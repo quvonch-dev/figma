@@ -1,0 +1,605 @@
+@media (max-width: 1200px) {
+  .logo-header {
+    width: calc(100% - 48px);
+    margin: 20px auto;
+  }
+
+  .container {
+    padding: 0 18px;
+  }
+
+  .nav-list {
+    gap: 26px;
+  }
+
+  .nav-list a {
+    font-size: 17px;
+  }
+
+  .talk-btn {
+    width: 180px;
+    height: 56px;
+    font-size: 20px;
+  }
+
+  .hero-wrapper,
+  .about-wrapper,
+  .contact-wrapper {
+    gap: 50px;
+  }
+
+  .hero-text h1 {
+    font-size: 52px;
+    max-width: 330px;
+  }
+
+  .hero-text p {
+    font-size: 18px;
+    margin-bottom: 34px;
+  }
+
+  .hero-btn {
+    width: 280px;
+    height: 78px;
+    font-size: 24px;
+  }
+
+  .section {
+    padding: 75px 0;
+  }
+
+  .section-title {
+    font-size: 36px;
+    margin-bottom: 52px;
+  }
+
+  .skill-card h3,
+  .price-card h3 {
+    font-size: 22px;
+  }
+
+  .skill-card p,
+  .price-card p,
+  .about-text p,
+  .contact-text p {
+    font-size: 16px;
+  }
+
+  .dark-btn {
+    min-width: 170px;
+    height: 50px;
+    font-size: 16px;
+  }
+
+  .price-card img {
+    height: 200px;
+  }
+
+  .price-box strong {
+    font-size: 22px;
+  }
+
+  .footer-wrapper p {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 992px) {
+  .logo-header {
+    width: calc(100% - 48px);
+    margin: 20px auto;
+  }
+
+  .nav,
+  .talk-btn {
+    display: none;
+  }
+
+  .menu-btn {
+    display: block;
+  }
+
+  .mobile-menu.show {
+    display: block;
+  }
+
+  .header {
+    padding: 28px 0 22px;
+  }
+
+  .logo {
+    font-size: 32px;
+  }
+
+  .hero {
+    padding: 10px 0 60px;
+  }
+
+  .hero-wrapper,
+  .about-wrapper,
+  .contact-wrapper {
+    flex-direction: column;
+    text-align: center;
+    gap: 38px;
+  }
+
+  .hero-text,
+  .hero-image,
+  .about-text,
+  .about-image,
+  .contact-image,
+  .contact-text {
+    width: 100%;
+  }
+
+  .hero-image {
+    order: 1;
+  }
+
+  .hero-text {
+    order: 2;
+  }
+
+  .hero-text h1 {
+    max-width: 100%;
+    font-size: 44px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 20px;
+  }
+
+  .hero-text p,
+  .about-text p,
+  .contact-text p {
+    max-width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .hero-image img,
+  .about-image img,
+  .contact-image img {
+    max-width: 460px;
+    margin: 0 auto;
+  }
+
+  .section-title-left {
+    text-align: center;
+  }
+
+  .skills-grid {
+    grid-template-columns: 1fr 1fr;
+    grid-template-areas:
+      "speaking writing"
+      "speaking reading"
+      "listening listening";
+  }
+
+  .listening-card {
+    padding: 22px;
+  }
+
+  .about-stats {
+    justify-content: center;
+    gap: 40px;
+  }
+
+  .pricing-grid {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+  }
+
+  .price-card {
+    width: 47%;
+    text-align: center;
+    align-items: center;
+  }
+
+  .price-card h3 {
+    min-height: auto;
+  }
+
+  .price-card p {
+    max-width: 100%;
+  }
+
+  .contact-form {
+    flex-direction: column;
+  }
+
+  .contact-form input,
+  .contact-form button {
+    width: 100%;
+  }
+
+  .footer-wrapper {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+@media (max-width: 768px) {
+
+
+  .about-wrapper {
+    gap: 28px;
+  }
+
+  .about-image {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+  }
+
+  .about-image img {
+    width: 100%;
+    max-width: 300px;
+    height: auto;
+    object-fit: contain;
+  }
+
+  .logo-header {
+    width: calc(100% - 56px);
+    margin: 28px auto;
+  }
+
+  .container {
+    padding: 0 18px;
+  }
+
+  .header {
+    padding: 24px 0 16px;
+  }
+
+  .logo {
+    font-size: 26px;
+  }
+
+  .menu-btn {
+    width: 34px;
+    height: 26px;
+  }
+
+  .hero {
+    padding: 0 0 44px;
+  }
+
+  .hero-wrapper {
+    gap: 22px;
+  }
+
+  .hero-image img {
+    max-width: 330px;
+  }
+
+  .hero-text h1 {
+    font-size: 34px;
+    line-height: 1.3;
+    margin-bottom: 16px;
+  }
+
+  .hero-text p {
+    font-size: 16px;
+    line-height: 1.65;
+    margin-bottom: 24px;
+  }
+
+  .hero-btn {
+    width: 240px;
+    height: 62px;
+    font-size: 20px;
+    border-radius: 10px;
+  }
+
+  .section {
+    padding: 55px 0;
+  }
+
+  .section-title {
+    font-size: 30px;
+    margin-bottom: 34px;
+  }
+
+  .skills-grid {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "speaking"
+      "writing"
+      "reading"
+      "listening";
+  }
+
+  .skill-card,
+  .listening-card {
+    padding: 22px 16px 24px;
+  }
+
+  .listening-card {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 14px;
+  }
+
+  .skill-card img,
+  .speaking-card img,
+  .listening-card img {
+    height: auto;
+  }
+
+  .skill-card h3,
+  .price-card h3 {
+    font-size: 22px;
+  }
+
+  .skill-card p,
+  .price-card p,
+  .about-text p,
+  .contact-text p,
+  .stat-box span {
+    font-size: 14px;
+    line-height: 1.7;
+  }
+
+  .dark-btn {
+    min-width: 150px;
+    height: 46px;
+    font-size: 15px;
+  }
+
+  .about,
+  .pricing,
+  .contact {
+    padding-top: 70px;
+  }
+
+  .stat-box h3 {
+    font-size: 28px;
+  }
+
+  .price-card {
+    width: 100%;
+  }
+
+  .price-card img {
+    max-width: 260px;
+    height: auto;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .price-box strong {
+    font-size: 22px;
+  }
+
+  .price-box span {
+    font-size: 14px;
+  }
+
+  .contact {
+    padding-bottom: 60px;
+  }
+
+  .contact-wrapper {
+    gap: 28px;
+  }
+
+  .contact-image img {
+    max-width: 300px;
+  }
+
+  .contact-text .section-title {
+    margin-bottom: 18px;
+  }
+
+  .contact-text p {
+    margin-bottom: 20px;
+  }
+
+  .contact-form {
+    gap: 10px;
+  }
+
+  .contact-form input,
+  .contact-form button {
+    height: 50px;
+    font-size: 14px;
+    border-radius: 8px;
+  }
+
+  .footer {
+    padding: 0 0 32px;
+  }
+
+  .footer-wrapper {
+    padding-top: 20px;
+    gap: 10px;
+  }
+
+  .footer-wrapper .logo {
+    font-size: 22px;
+  }
+
+  .footer-wrapper p {
+    font-size: 11px;
+    line-height: 1.6;
+  }
+}
+
+@media (max-width: 576px) {
+
+
+  .about-image img {
+    max-width: 240px;
+  }
+
+  .logo-header {
+    width: calc(100% - 40px);
+    margin: 22px auto;
+  }
+
+  .container {
+    padding: 0 16px;
+  }
+
+  .header {
+    padding: 22px 0 14px;
+  }
+
+  .logo {
+    font-size: 22px;
+  }
+
+  .menu-btn {
+    width: 32px;
+    height: 24px;
+  }
+
+  .hero-image img {
+    max-width: 280px;
+  }
+
+  .hero-text h1 {
+    font-size: 28px;
+  }
+
+  .hero-text p {
+    font-size: 14px;
+    line-height: 1.7;
+  }
+
+  .hero-btn {
+    width: 100%;
+    height: 54px;
+    font-size: 17px;
+  }
+
+  .section-title {
+    font-size: 26px;
+  }
+
+  .skill-card h3,
+  .price-card h3 {
+    font-size: 20px;
+  }
+
+  .about-stats {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .stat-box h3 {
+    font-size: 26px;
+  }
+
+  .contact {
+    padding-top: 55px;
+    padding-bottom: 50px;
+  }
+
+  .contact-wrapper {
+    gap: 22px;
+  }
+
+  .contact-image img {
+    max-width: 230px;
+  }
+
+  .contact-text .section-title {
+    font-size: 30px;
+    margin-bottom: 16px;
+  }
+
+  .contact-text p {
+    font-size: 13px;
+    line-height: 1.65;
+    margin-bottom: 18px;
+  }
+
+  .contact-form {
+    gap: 8px;
+  }
+
+  .contact-form input,
+  .contact-form button {
+    height: 40px;
+    font-size: 13px;
+    border-radius: 7px;
+  }
+
+  .footer {
+    padding: 0 0 28px;
+  }
+
+  .footer-wrapper {
+    padding-top: 18px;
+  }
+
+  .footer-wrapper .logo {
+    font-size: 20px;
+  }
+
+  .footer-wrapper p {
+    font-size: 9px;
+    line-height: 1.5;
+  }
+}
+
+@media (max-width: 390px) {
+
+  .about-image img {
+    max-width: 210px;
+  }
+
+
+  .logo-header {
+    width: calc(100% - 30px);
+    margin: 18px auto;
+  }
+
+  .container {
+    padding: 0 14px;
+  }
+
+  .hero-image img {
+    max-width: 255px;
+  }
+
+  .hero-text h1 {
+    font-size: 24px;
+  }
+
+  .section-title {
+    font-size: 24px;
+  }
+}
+
+@media (max-width: 320px) {
+  .logo-header {
+    width: calc(100% - 20px);
+    margin: 10px auto;
+  }
+
+  .container {
+    padding: 0 10px;
+  }
+
+  .hero-text h1 {
+    font-size: 22px;
+  }
+
+  .section-title {
+    font-size: 22px;
+  }
+
+  .skill-card,
+  .listening-card {
+    padding: 18px 12px 20px;
+  }
+
+  .dark-btn {
+    min-width: 135px;
+    height: 42px;
+    font-size: 14px;
+  }
+}
